@@ -1,0 +1,6 @@
+{
+  "name": "Lakbay Archive",
+  "description": "Editorial photo and motion gallery showcasing lakeside landscapes, pine groves, portraits, and open highland rides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
